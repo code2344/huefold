@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "presets": {
+    "stone-loop": {
+      "wallpaper": "~/Pictures/Wallpapers/stone-loop.jpg",
+      "palette": {
+        "accent": "#89B4FA",
+        "background": "#0B0F14",
+        "foreground": "#E2E8F0",
+        "muted": "#64748B"
+      }
+    }
+  }
+}
